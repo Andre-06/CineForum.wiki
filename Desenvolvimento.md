@@ -107,7 +107,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 ```
 
-###Formatação Visual, Posicionamento
+### Formatação Visual, Posicionamento
 A formatação visual e o posicionamento são realizados utilizando Flexbox e Grid Layout. Por exemplo, a classe `.grid-template` utiliza Grid Layout para organizar os elementos e a classe `.navigation` que utiliza uma Flexbox no menu.
 
 **Exemplos:**
@@ -192,8 +192,7 @@ Rotação do cartão:
 }
 ```
 
-
-###Animação, Media Type Queries, Responsividade 
+### Animação, Media Type Queries, Responsividade 
 Para garantir a responsividade, foram utilizados media queries que adaptam o layout do site para diferentes tamanhos de tela. Essas media queries são aplicadas de acordo com a resolução do dispositivo, ajustando a largura da tela e outras propriedades conforme necessário.
 O uso de animações e transições CSS aprimora a interatividade e a experiência do usuário. Elas são aplicadas a diversos elementos, como os cartões de filmes e o botão "Voltar ao Topo".
 
