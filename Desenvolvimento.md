@@ -258,3 +258,27 @@ Animações CSS:
 
 Com esta estrutura de páginas e códigos, o CineForum se apresenta como uma plataforma robusta, moderna e interativa, que cumpre com os requisitos de design responsivo e experiência do usuário. A aplicação das técnicas de CSS avançadas garante um site visualmente atraente e funcional.
 
+## Deployment
+
+O deploy do projeto CineForum foi realizado utilizando o serviço de hospedagem Render. Render é uma plataforma moderna que facilita o deploy de aplicações web, oferecendo uma integração simples com repositórios GitHub e ferramentas para CI/CD (Continuous Integration/Continuous Deployment).
+
+### Passos para o Deploy no Render
+
+1. **Criação da Conta no Render:** Acesse o [site do Render](https://render.com/) e crie uma conta gratuita.
+2. **Conexão com o GitHub:** Após criar a conta, conecte seu repositório GitHub com o Render.
+3. **Novo Serviço Web:** Clique em "New Web Service" e selecione o repositório do projeto CineForum.
+4. **Configuração do Serviço:** Configure o serviço com as seguintes especificações:
+   - **Nome:** CineForum
+   - **Branch:** Escolha a branch principal (geralmente "main" ou "master").
+   - **Build Command:** Comando para construir a aplicação (se necessário).
+   - **Start Command:** Comando para iniciar a aplicação.
+5. **Deploy Automático:** Ative o deploy automático para que cada nova alteração na branch selecionada dispare um novo deploy no Render.
+
+### Acessando o Projeto
+
+O projeto CineForum está disponível publicamente através do link abaixo. Sinta-se à vontade para visitar e explorar a plataforma:
+
+[CineForum - https://cineforum-1jtf.onrender.com](https://cineforum-1jtf.onrender.com)
+
+Com o deploy no Render, garantimos que a aplicação esteja sempre acessível e atualizada, proporcionando uma experiência contínua e sem interrupções para os usuários.
+
