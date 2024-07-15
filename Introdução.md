@@ -32,4 +32,6 @@ Este trabalho está organizado da seguinte forma:
 - Introdução: Apresentação geral do projeto, seus objetivos, escopo e justificativa.
 - Desenvolvimento: Detalhamento das etapas de desenvolvimento do projeto, incluindo a implementação das funcionalidades e a aplicação das técnicas de CSS.
 - Conclusão: Reflexão sobre os resultados alcançados e as lições aprendidas durante o desenvolvimento do projeto.
-- Referências: Refer
+- Referências: Referências utilizadas para a realização do trabalho.
+
+Através desta documentação, espera-se fornecer uma visão clara e detalhada do processo de desenvolvimento do CineForum, destacando as principais etapas e desafios enfrentados, bem como as soluções implementadas para alcançar os objetivos propostos.
